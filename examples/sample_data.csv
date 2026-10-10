@@ -1,0 +1,13 @@
+Sample,Group,Gene,Ct,Replicate
+Control_1,Control,GAPDH,22.15,1
+Control_1,Control,GAPDH,22.28,2
+Control_1,Control,GAPDH,22.19,3
+Control_1,Control,Target_X,30.15,1
+Control_1,Control,Target_X,30.22,2
+Control_1,Control,Target_X,30.18,3
+Treatment_1,Treatment,GAPDH,22.05,1
+Treatment_1,Treatment,GAPDH,22.18,2
+Treatment_1,Treatment,GAPDH,22.12,3
+Treatment_1,Treatment,Target_X,28.45,1
+Treatment_1,Treatment,Target_X,28.62,2
+Treatment_1,Treatment,Target_X,28.51,3

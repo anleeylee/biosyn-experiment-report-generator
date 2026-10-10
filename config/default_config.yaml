@@ -1,0 +1,35 @@
+# BioSyn Experiment Report Generator — Default Config
+report:
+  template: default_scientific    # default_scientific | qPCR | sequence | primer_qc | custom
+  include_sections:
+    - Experiment Overview
+    - Input Data
+    - Methods / Calculations
+    - Data QC
+    - Results
+    - Tables
+    - Figures
+    - Interpretation Notes
+    - Limitations
+    - Appendix
+
+statistics:
+  descriptive: [mean, median, sd, sem, cv, ci_95]
+  tests: [t_test, anova, correlation]
+  auto_select_tests: false       # user must explicitly choose
+
+figures:
+  types: [bar, histogram, boxplot, scatter, line, heatmap]
+  dpi: 150
+  format: png
+
+ai:
+  enabled: false                # AI is optional, disabled by default
+  provider: none                # none | local | openai_compatible
+  evidence_binding: true        # every AI conclusion must bind to data
+  levels: [FACT, CALCULATION, OBSERVATION, INTERPRETATION, HYPOTHESIS]
+
+export:
+  formats: [html, markdown, docx, pdf]
+  include_disclaimer: true
+  include_provenance: true
