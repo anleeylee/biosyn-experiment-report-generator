@@ -6,12 +6,12 @@
 
 Lab data lives in spreadsheets, FASTA files, and notebooks. Writing a report means copy-pasting everything by hand. **BioSyn Experiment Report Generator** structures the entire workflow: import → clean → analyze → figure → report, with every step recorded for reproducibility.
 
-> For online research tools, visit [BioSyn experiment report tools](https://biosyn-inc.com/tools/experiment-report-generator) — this is the desktop report-generation companion.
+> For online research tools, visit [BioSyn experiment report tools](https://biosyn-inc.com/calculators/) — this is the desktop report-generation companion.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/your-org/biosyn-experiment-report-generator.git
+git clone https://github.com/anleeylee/biosyn-experiment-report-generator.git
 cd biosyn-experiment-report-generator
 pip install -r requirements.txt
 

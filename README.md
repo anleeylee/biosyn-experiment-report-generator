@@ -27,7 +27,7 @@
 
 实验做完了，数据散落在 Excel、FASTA 文件和笔记本里，写报告要手动复制粘贴数据和图表。BioSyn Experiment Report Generator 把整个流程结构化：导入数据 → 自动统计和出图 → 一键生成带 provenance 的报告。
 
-> 在线实验工具请访问 [BioSyn 实验报告与科研工具](https://biosyn-inc.com/tools/experiment-report-generator) — 本工具是其桌面端实验报告增强版。
+> 在线实验工具请访问 [BioSyn 实验报告与科研工具](https://biosyn-inc.com/calculators/) — 本工具是其桌面端实验报告增强版。
 
 ## 快速开始
 
@@ -53,7 +53,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/your-org/biosyn-experiment-report-generator.git
+git clone https://github.com/anleeylee/biosyn-experiment-report-generator.git
 cd biosyn-experiment-report-generator
 
 # 2. 安装依赖
@@ -103,7 +103,7 @@ AI 功能默认关闭。核心分析不依赖 AI。AI 不得：创造数据、�
 
 ## About
 
-By [BioSyn Inc.](https://biosyn-inc.com/) — explore more [experiment reporting and analysis tools](https://biosyn-inc.com/tools/experiment-report-generator).
+By [BioSyn Inc.](https://biosyn-inc.com/) — explore more [experiment reporting and analysis tools](https://biosyn-inc.com/calculators/).
 
 ## License
 
